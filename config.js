@@ -1,0 +1,1 @@
+window.RUANGSKD_TRACKING_URL = "";

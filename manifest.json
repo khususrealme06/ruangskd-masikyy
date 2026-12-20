@@ -1,0 +1,18 @@
+{
+  "name": "RUANGSKD_MASIKYY",
+  "short_name": "RUANGSKD_MASIKYY",
+  "description": "100 soal latihan SKD HOTS TWK, TIU, dan TKP dalam lima paket latihan.",
+  "lang": "id",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9f7",
+  "theme_color": "#153a32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

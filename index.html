@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#153a32">
+    <meta name="description" content="100 soal latihan SKD HOTS TWK, TIU, dan TKP dalam lima paket latihan.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="RUANGSKD_MASIKYY">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <title>RUANGSKD_MASIKYY — Latihan HOTS</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="RUANGSKD_MASIKYY, beranda">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RUANGSKD_MASIKYY</span>
+      </a>
+      <button id="install-button" class="install-button" type="button">Cara pasang</button>
+    </header>
+
+    <main id="app">
+      <section id="home-screen" class="screen">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="live-dot"></span> TEMAN LATIHAN SKD-MU</p>
+            <h1>Siap hadapi soal<br><span>yang lebih menantang?</span></h1>
+            <p class="hero-text">Latihan soal berbasis situasi untuk mengasah penalaran TWK, TIU, dan TKP — bukan sekadar hafalan.</p>
+            <button id="start-button" class="primary-button" type="button">Mulai latihan <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-card"><span>SKD</span><strong>+</strong><small>LEVEL UP</small></div>
+            <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+          </div>
+        </div>
+
+        <section class="section-block">
+          <div class="section-heading">
+            <div><p class="eyebrow">MULAI DARI SINI</p><h2>Pilih paket latihan</h2></div>
+            <p class="section-note">100 soal · 5 paket latihan</p>
+          </div>
+          <div class="package-grid">
+            <button class="category-card package-card" data-package="all" type="button">
+              <span class="category-icon icon-all">✳</span><span class="category-name">Paket lengkap</span>
+              <span class="category-desc">Semua subtes, 5 paket digabung</span><span class="category-count">100 soal <span>→</span></span>
+            </button>
+            <button class="category-card package-card" data-package="P1" type="button">
+              <span class="category-icon icon-twk">01</span><span class="category-name">Paket 1</span>
+              <span class="category-desc">Nalar dasar</span><span class="category-count">20 soal <span>→</span></span>
+            </button>
+            <button class="category-card package-card" data-package="P2" type="button">
+              <span class="category-icon icon-tiu">02</span><span class="category-name">Paket 2</span>
+              <span class="category-desc">Analisis situasi</span><span class="category-count">20 soal <span>→</span></span>
+            </button>
+            <button class="category-card package-card" data-package="P3" type="button">
+              <span class="category-icon icon-tiu">03</span><span class="category-name">Paket 3</span>
+              <span class="category-desc">Numerik &amp; kebangsaan</span><span class="category-count">20 soal <span>→</span></span>
+            </button>
+            <button class="category-card package-card" data-package="P4" type="button">
+              <span class="category-icon icon-tkp">04</span><span class="category-name">Paket 4</span>
+              <span class="category-desc">Logika &amp; pelayanan</span><span class="category-count">20 soal <span>→</span></span>
+            </button>
+            <button class="category-card package-card" data-package="P5" type="button">
+              <span class="category-icon icon-all">05</span><span class="category-name">Paket 5</span>
+              <span class="category-desc">Integrasi HOTS</span><span class="category-count">20 soal <span>→</span></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="section-block subject-block">
+          <div class="section-heading">
+            <div><p class="eyebrow">LATIHAN TERARAH</p><h2>Pilih subtes</h2></div>
+            <p class="section-note">Bank soal yang sama, difilter per subtes</p>
+          </div>
+          <div class="category-grid">
+            <button class="category-card" data-category="TWK" type="button">
+              <span class="category-icon icon-twk">◈</span><span class="category-name">TWK</span>
+              <span class="category-desc">Kebangsaan, integritas, konstitusi</span><span class="category-count" id="twk-count">30 soal <span>→</span></span>
+            </button>
+            <button class="category-card" data-category="TIU" type="button">
+              <span class="category-icon icon-tiu">⌘</span><span class="category-name">TIU</span>
+              <span class="category-desc">Verbal, numerik, analitis, figural</span><span class="category-count" id="tiu-count">35 soal <span>→</span></span>
+            </button>
+            <button class="category-card" data-category="TKP" type="button">
+              <span class="category-icon icon-tkp">◎</span><span class="category-name">TKP</span>
+              <span class="category-desc">Pelayanan, profesionalisme, sosial</span><span class="category-count" id="tkp-count">35 soal <span>→</span></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="bottom-row">
+          <div class="tip-card"><span class="tip-icon">✦</span><div><strong>Belajar dari pembahasan</strong><p>Setiap soal dilengkapi alasan di balik jawaban terbaik.</p></div></div>
+          <div class="progress-card"><div><span class="eyebrow">RIWAYATMU</span><strong id="home-progress">Belum ada latihan</strong></div><span class="progress-ring" id="progress-ring">0%</span></div>
+        </section>
+        <p id="tracking-status-home" class="tracking-status" hidden></p>
+        <p class="disclaimer">Soal latihan orisinal untuk belajar, bukan materi resmi atau bocoran seleksi.</p>
+      </section>
+
+      <section id="quiz-screen" class="screen" hidden>
+        <div class="quiz-top">
+          <button id="exit-button" class="back-button" type="button"><span aria-hidden="true">←</span> Beranda</button>
+          <div class="quiz-meta"><span id="quiz-mode-label" class="mode-label">MODE LATIHAN</span><span id="timer" class="timer">◷ 10:00</span></div>
+        </div>
+        <div class="quiz-progress"><div class="progress-track"><span id="progress-bar"></span></div><span id="question-count">1 / 9</span></div>
+        <div class="question-layout">
+          <article class="question-card">
+            <div class="question-label"><span id="question-category" class="pill">TWK</span><span id="question-topic">Kebangsaan</span></div>
+            <h2 id="question-text"></h2>
+            <div id="question-matrix" class="question-matrix" hidden></div>
+            <div id="options" class="options" role="group" aria-label="Pilihan jawaban"></div>
+            <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+            <div class="question-actions"><button id="next-button" class="primary-button" type="button" disabled>Jawab dulu <span aria-hidden="true">→</span></button></div>
+          </article>
+          <aside class="quiz-aside"><div class="aside-icon">✳</div><h3>Gunakan penalaranmu</h3><p>Baca situasinya dengan teliti. Pilih tindakan yang paling tepat, bukan yang paling cepat.</p><div class="aside-divider"></div><span id="mode-hint">Mode latihan menampilkan pembahasan setelah setiap jawaban.</span></aside>
+        </div>
+      </section>
+
+      <section id="result-screen" class="screen" hidden>
+        <div class="result-card">
+          <span class="result-icon">✦</span><p class="eyebrow">SESI SELESAI</p>
+          <h1 id="result-title">Latihan yang bagus!</h1>
+          <p id="result-message" class="result-message"></p>
+          <div class="score-grid">
+            <div class="score-box"><span>Skor latihan</span><strong id="result-score">0</strong></div>
+            <div class="score-box"><span>Jawaban tepat</span><strong id="result-correct">0/9</strong></div>
+            <div class="score-box"><span>Waktu</span><strong id="result-time">0 mnt</strong></div>
+          </div>
+          <div id="result-breakdown" class="breakdown"></div>
+          <p id="submission-status" class="submission-status" role="status"></p>
+          <button id="retry-submit" class="secondary-button retry-submit" type="button" hidden>Coba kirim lagi</button>
+          <div class="result-actions"><button id="retry-button" class="primary-button" type="button">Coba lagi <span aria-hidden="true">↻</span></button><button id="home-button" class="secondary-button" type="button">Kembali ke beranda</button></div>
+        </div>
+      </section>
+    </main>
+    <dialog id="participant-dialog" class="participant-dialog">
+      <form id="participant-form">
+        <p class="eyebrow">PEMANTAUAN LATIHAN</p>
+        <h2>Siapa yang mengerjakan?</h2>
+        <label for="participant-name">Nama atau nama panggilan</label>
+        <input id="participant-name" name="participantName" maxlength="60" autocomplete="nickname" required>
+        <p class="privacy-notice">Nama, paket, jawaban tiap soal, skor, dan percobaan selesai akan dicatat di Google Sheet pemilik aplikasi. Gunakan nama panggilan; jangan masukkan data sensitif.</p>
+        <div class="dialog-actions">
+          <button id="cancel-start" class="secondary-button" type="button">Batal</button>
+          <button class="primary-button" type="submit">Mulai latihan</button>
+        </div>
+      </form>
+    </dialog>
+    <footer><span>RUANGSKD_MASIKYY</span><span>Belajar cerdas, melangkah yakin.</span></footer>
+    <script src="config.js"></script>
+    <script src="question-bank.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
